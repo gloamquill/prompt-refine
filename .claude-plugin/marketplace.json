@@ -1,6 +1,6 @@
 {
   "name": "prompt-refine",
-  "owner": { "name": "vesperadriangray-source" },
+  "owner": { "name": "gloamquill" },
   "plugins": [
     {
       "name": "prompt-refine",

@@ -3,7 +3,7 @@
 [简体中文](#简体中文) · [繁體中文](#繁體中文) · [English](#english)
 
 ```
-/plugin marketplace add vesperadriangray-source/prompt-refine
+/plugin marketplace add gloamquill/prompt-refine
 /plugin install prompt-refine@prompt-refine
 ```
 
